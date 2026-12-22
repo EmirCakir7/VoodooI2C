@@ -9,7 +9,7 @@ on:
 jobs:
   build:
     name: Kext Build
-    runs-on: macos-15-intel
+    runs-on: macos-15
     steps:
     - name: Checkout VoodooI2C
       uses: actions/checkout@v4
